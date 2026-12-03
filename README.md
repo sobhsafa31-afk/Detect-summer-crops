@@ -2,8 +2,6 @@
 
 A small Python desktop application that estimates the type of selected summer crops and vegetables from image color and brightness features.
 
-
-
 ## Features
 
 - Desktop graphical interface built with `tkinter`
@@ -16,13 +14,13 @@ A small Python desktop application that estimates the type of selected summer cr
 
 ```text
 Detect-summer-crops/
-├── main.py                  # Desktop interface and classification flow
-├── Function_images.py       # Image loading, feature extraction, and classification rules
-├── requirements.txt         # Python dependencies
-├── README.md                # Project documentation
-├── .gitignore               # Local and generated files excluded from Git
+├── main.py
+├── Function_images.py
+├── requirements.txt
+├── README.md
+├── .gitignore
 └── docs/
-    └── KNOWN_ISSUES.md      # Known issues and review notes
+    └── KNOWN_ISSUES.md
 ```
 
 ## Requirements
@@ -40,7 +38,7 @@ Detect-summer-crops/
    cd Detect-summer-crops
    ```
 
-2. (Recommended) Create and activate a virtual environment.
+2. Create and activate a virtual environment (recommended).
 
    **Windows (PowerShell)**
 
@@ -68,7 +66,7 @@ Detect-summer-crops/
    python main.py
    ```
 
-5. Enter the local path to an image in the address field and select the submit button.
+5. Enter the local path to an image and select the submit button.
 
 ## How Classification Works
 
@@ -84,7 +82,7 @@ This project does not use a trained machine-learning model. Lighting, background
 - No automated test suite or documented accuracy evaluation is currently included.
 - Support for different image modes and invalid inputs requires further validation.
 - The color-based rules have not been validated for production or safety-critical use.
-- The high-priority issues previously identified have been addressed on the current review branch. Remaining findings are documented in [Known Issues and Review Notes](docs/KNOWN_ISSUES.md).
+- Additional findings and review notes are documented in [Known Issues and Review Notes](docs/KNOWN_ISSUES.md).
 
 ## Contributing
 
